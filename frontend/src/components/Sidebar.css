@@ -1,0 +1,194 @@
+﻿.sb {
+  width: 240px;
+  min-width: 240px;
+  background: oklch(18% 0.06 270);
+  border-right: 1px solid oklch(26% 0.07 270);
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  overflow-y: auto;
+  font-family: 'Roboto Slab', system-ui, sans-serif;
+}
+
+/* â”€â”€ Brand â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.sb-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 28px 22px 22px;
+  border-bottom: 1px solid oklch(28% 0.07 270);
+}
+
+.sb-logo {
+  width: 40px; height: 40px;
+  background: oklch(60% 0.24 280);
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 800;
+  color: oklch(98% 0.01 280);
+  letter-spacing: 0.04em;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px oklch(60% 0.24 280 / 0.35);
+}
+
+.sb-name {
+  font-size: 20px;
+  font-weight: 800;
+  color: oklch(97% 0.01 280);
+  letter-spacing: -0.02em;
+}
+
+/* â”€â”€ Nav â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.sb-nav {
+  flex: 1;
+  padding: 18px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.sb-section-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: oklch(50% 0.06 270);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  padding: 4px 10px 12px;
+}
+
+.sb-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 12px 14px;
+  border: none;
+  background: transparent;
+  color: oklch(72% 0.05 270);
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  font-family: 'Roboto Slab', system-ui, sans-serif;
+  text-align: left;
+  width: 100%;
+  transition: background 0.14s, color 0.14s;
+  cursor: pointer;
+  line-height: 1.3;
+}
+
+.sb-item:hover {
+  background: oklch(100% 0 0 / 0.08);
+  color: oklch(95% 0.02 270);
+}
+
+.sb-item--on {
+  background: oklch(60% 0.24 280 / 0.20);
+  color: oklch(88% 0.14 280);
+  font-weight: 700;
+}
+
+.sb-icon {
+  width: 22px;
+  text-align: center;
+  font-size: 16px;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.sb-label { flex: 1; }
+
+.sb-pip {
+  width: 7px; height: 7px;
+  background: oklch(72% 0.22 280);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* Disabled state (account already exists) */
+.sb-item--disabled {
+  opacity: 0.40;
+  cursor: not-allowed !important;
+}
+.sb-item--disabled:hover {
+  background: transparent !important;
+  color: oklch(68% 0.04 275) !important;
+}
+
+.sb-lock {
+  font-size: 11px;
+  color: oklch(60% 0.10 155);
+  background: oklch(100% 0 0 / 0.10);
+  border-radius: 4px;
+  padding: 1px 5px;
+  flex-shrink: 0;
+}
+
+/* â”€â”€ Footer / User â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+.sb-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 16px;
+  border-top: 1px solid oklch(28% 0.07 270);
+  gap: 10px;
+}
+
+.sb-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.sb-avatar {
+  width: 38px; height: 38px;
+  background: oklch(44% 0.20 280);
+  border-radius: 10px;
+  color: oklch(97% 0.01 280);
+  font-size: 15px;
+  font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+
+.sb-user-text {
+  display: flex; flex-direction: column; gap: 3px; min-width: 0;
+}
+
+.sb-user-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: oklch(95% 0.01 280);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sb-user-role {
+  font-size: 11px;
+  font-weight: 600;
+  color: oklch(55% 0.05 270);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.sb-logout {
+  background: transparent;
+  border: none;
+  color: oklch(48% 0.05 270);
+  font-size: 18px;
+  padding: 7px;
+  border-radius: 8px;
+  flex-shrink: 0;
+  transition: color 0.13s, background 0.13s;
+  cursor: pointer;
+}
+
+.sb-logout:hover {
+  color: oklch(65% 0.22 25);
+  background: oklch(100% 0 0 / 0.07);
+}
+
